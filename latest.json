@@ -1,16 +1,16 @@
 {
-  "version": "v0.1.5",
+  "version": "v0.1.6",
   "source_repository": "penta-cube/coco-connect-syscap",
-  "source_sha": "13eed20ad70335cbbab5c2ee6d5ac6c857f0e52b",
+  "source_sha": "d76637f0f822a5ae7254d11b80235fdd74c71414",
   "schematic_model_sha": "89fc81dbf559d798d18894f2cf5ef98bfda961f9",
   "source_ref": "main",
   "platforms": [
     "windows-x64"
   ],
-  "validation": "cargo test --locked; cargo build --release --locked; CLI --help; Cadence 25.1 Tcl 8.6에서 보호 런타임 로드 및 ping, Python·Tcl/MCP 테스트",
+  "validation": "cargo test --locked (84 passed); cargo build --release --locked; CLI --help; Python/Tcl/MCP regression tests (63 passed); protected Tcl 8.6 load and ping smoke; protected Tcl loader loaded in System Capture 25.1. Live BOM batch input and timeout recovery were not verified for this package.",
   "test_counts": [
     [
-      "75",
+      "84",
       "0",
       "0"
     ]
@@ -18,18 +18,18 @@
   "assets": [
     {
       "name": "bridge.tbc",
-      "bytes": 14251,
-      "sha256": "9bd0c8ce692a1bdcef1e216f878bfe70d930e02c0c90aab693b6d73406d15d70"
+      "bytes": 14832,
+      "sha256": "47c0e2100208b2ffd3d51f405d1b0abf92d48b5625a397f22dcd4dd61e08ff16"
     },
     {
       "name": "coco-connect-syscap-windows-x64.zip",
-      "bytes": 2206721,
-      "sha256": "a5c1c89d619c1ba48e21b4f4c104fbaddce879d1dc463725c59157ea8e64460c"
+      "bytes": 2255612,
+      "sha256": "da3c5b3290a0108eb17ecaa01e8dd0c8da5726352d2a55c5b9324dd6257737ac"
     },
     {
       "name": "coco-connect-syscap.exe",
-      "bytes": 5599744,
-      "sha256": "fd8a57c66cdbe97ffb0ae6af56a59e47e56cf9e0048bb5613a086d514b63b17a"
+      "bytes": 5755392,
+      "sha256": "8747b43b7e84999d827ba6bb6bb27ded4508e8011475d773c2fd32e5bfe63a8f"
     },
     {
       "name": "coco_syscap_bootstrap.tcl",
@@ -68,8 +68,8 @@
     },
     {
       "name": "property.tbc",
-      "bytes": 11775,
-      "sha256": "989fdc0f461d0865176affe842f15e1419855ce6c95e1bec46a75e64b17b698a"
+      "bytes": 32181,
+      "sha256": "a4c2d237e2f4651847e9439226f1dfcf29df28e7206af3a08eb27da3b8d7dfb9"
     },
     {
       "name": "registered_generation.tbc",
@@ -98,8 +98,8 @@
     },
     {
       "name": "tbcload.dll",
-      "bytes": 169984,
-      "sha256": "e73667e7a0aa3219ab375b06ac639aabfc20cd6c80de3652e53f1db56fd7f8ff"
+      "bytes": 153088,
+      "sha256": "a18fd4fc26aae76df94ee0bdbd2924cc182008e6cf09abf6610bffca10c0b13c"
     },
     {
       "name": "timing.tbc",
@@ -112,5 +112,5 @@
       "sha256": "6c6aec23df6bbedd8f92f52d7ace536cf69879bd139c9abe6eea74ee474dc54e"
     }
   ],
-  "runtime_repository_sha": "9a24abf5d856e98e1dcf98d4ff6ef8eed61ebd7c"
+  "runtime_repository_sha": "f6b33484af67697693445de2602114a0c15ea054"
 }
